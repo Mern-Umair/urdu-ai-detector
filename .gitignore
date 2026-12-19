@@ -1,5 +1,6 @@
 # Data (copyrighted book text + large files) - never upload to GitHub
-data/raw/**/*
+data/raw/*/*
+!data/raw/*/.gitkeep
 data/processed/*
 data/external/*
 !data/**/.gitkeep
