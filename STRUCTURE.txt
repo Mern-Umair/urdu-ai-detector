@@ -1,0 +1,18 @@
+urdu-ai-detector/
+├── data/
+│   ├── raw/
+│   │   ├── books/        PDFs of pre-AI Urdu books
+│   │   └── ai/           AI-generated Urdu text
+│   ├── external/         Zain Ali + M4 public datasets
+│   ├── processed/        final cleaned CSV files
+│   └── metadata/         books.csv, topics.csv
+├── dataset_tools/        scripts to build the dataset
+├── notebooks/            Colab/Jupyter experiments
+├── training/             model training scripts
+├── models/               trained model files
+├── backend/              FastAPI server
+├── frontend/             React web app
+├── docs/                 report and notes
+├── README.md
+├── requirements.txt
+└── .gitignore

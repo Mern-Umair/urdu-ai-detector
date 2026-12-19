@@ -1,0 +1,31 @@
+# Data (copyrighted book text + large files) - never upload to GitHub
+data/raw/
+data/processed/
+data/external/
+*.pdf
+
+# Models
+models/*
+!models/.gitkeep
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node / React
+node_modules/
+frontend/dist/
+
+# Secrets (API keys)
+.env
+
+# OS
+.DS_Store
+Thumbs.db

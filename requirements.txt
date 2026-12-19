@@ -1,0 +1,6 @@
+# Step 1-4: dataset and baseline
+pandas
+pymupdf
+scikit-learn
+openpyxl
+# Later steps (training, backend) will add more
