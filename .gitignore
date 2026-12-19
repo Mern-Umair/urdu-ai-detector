@@ -1,9 +1,8 @@
 # Data (copyrighted book text + large files) - never upload to GitHub
-data/raw/
-data/processed/
-data/external/
-*.pdf
-
+data/raw/**/*
+data/processed/*
+data/external/*
+!data/**/.gitkeep
 # Models
 models/*
 !models/.gitkeep
