@@ -1,7 +1,6 @@
-# Urdu AI-Generated Text Detector (FYP)
+# Urdu AI-Generated Text Detector
 
-Superior University Lahore, Faculty of CS&IT.
-Team: Umair Tahir, Rana Ali Husnain, Ali Raza.
+
 
 The tool checks Urdu text, labels each sentence as human-written or AI-generated,
 and shows the AI percentage of the whole text.
